@@ -1,0 +1,23 @@
+{
+  "name": "eventora-frontend",
+  "private": true,
+  "scripts": {
+    "dev": "npm --prefix ../vite-project run dev",
+    "build": "npm --prefix ../vite-project run build",
+    "lint": "npm --prefix ../vite-project run lint",
+    "preview": "npm --prefix ../vite-project run preview"
+  },
+  "dependencies": {
+    "@hookform/resolvers": "^7.0.10",
+    "@tailwindcss/vite": "^4.3.5",
+    "axios": "^1.21.1",
+    "bootstrap": "^5.3.9",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "react-hook-form": "^7.92.0",
+    "react-icons": "^5.7.0",
+    "react-router-dom": "^7.18.7",
+    "tailwindcss": "^4.3.5",
+    "zod": "^4.6.7"
+  }
+}
