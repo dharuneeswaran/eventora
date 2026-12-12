@@ -7,8 +7,8 @@ import { useState } from 'react'
 import api from '../api'
 
 const schema = z.object({
-  name: z.string().min(3, 'Name must contain at least 3 characters'),
-  email: z.string().email('Enter a valid email'),
+  name: z.string().trim().min(3, 'Name must contain at least 3 characters'),
+  email: z.string().trim().email('Enter a valid email'),
   password: z.string().min(6, 'Password must contain at least 6 characters'),
   confirmPassword: z.string()
 }).refine(data => data.password === data.confirmPassword, {
@@ -34,7 +34,11 @@ function Register() {
     setLoading(true)
     setMessage('')
 
-    api.post('/auth/register', data)
+    api.post('/auth/register', {
+      name: data.name,
+      email: data.email,
+      password: data.password
+    })
       .then(() => navigate('/login', { state: { message: 'Your account is ready. Please log in.' } }))
       .catch(error => {
         setMessage(error.response?.data?.message || 'Registration failed')
