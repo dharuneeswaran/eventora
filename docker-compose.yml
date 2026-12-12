@@ -1,0 +1,36 @@
+services:
+  backend:
+    build:
+      context: ./backend
+      dockerfile: Dockerfile
+    container_name: eventora-backend
+    restart: unless-stopped
+    env_file:
+      - ./backend/.env
+    environment:
+      PORT: 5000
+      CLIENT_ORIGIN: http://localhost:5173,http://127.0.0.1:5173
+    ports:
+      - "5000:5000"
+    networks:
+      - eventora-network
+
+  frontend:
+    build:
+      context: ./vite-project
+      dockerfile: ../frontend/Dockerfile
+      args:
+        VITE_API_URL: http://localhost:5000/api
+        VITE_SOCKET_URL: http://localhost:5000
+    container_name: eventora-frontend
+    restart: unless-stopped
+    ports:
+      - "5173:80"
+    depends_on:
+      - backend
+    networks:
+      - eventora-network
+
+networks:
+  eventora-network:
+    driver: bridge

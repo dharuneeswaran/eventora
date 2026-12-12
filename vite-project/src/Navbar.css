@@ -1,0 +1,124 @@
+.event-navbar {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  min-height: 76px;
+  padding: 12px 0;
+  background: rgba(255, 255, 255, 0.96);
+  border-bottom: 1px solid #edf0f5;
+  box-shadow: 0 8px 24px rgba(35, 45, 66, 0.06);
+  backdrop-filter: blur(12px);
+}
+
+.event-navbar .container {
+  max-width: 1180px;
+}
+
+.event-navbar .navbar-brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #1f2937;
+  font-size: 1.45rem;
+  font-weight: 800;
+  letter-spacing: -0.5px;
+  text-decoration: none;
+}
+
+.brand-icon {
+  display: inline-grid;
+  place-items: center;
+  width: 42px;
+  height: 42px;
+  border-radius: 12px;
+  color: #ffffff;
+  background: linear-gradient(135deg, #7c3aed, #ec4899);
+  box-shadow: 0 8px 18px rgba(124, 58, 237, 0.24);
+  font-size: 1.25rem;
+  font-weight: 800;
+}
+
+.event-navbar .navbar-nav {
+  gap: 6px;
+}
+
+.event-navbar .nav-link {
+  position: relative;
+  padding: 10px 12px !important;
+  border-radius: 9px;
+  color: #596275;
+  font-size: 0.95rem;
+  font-weight: 600;
+  transition: color 180ms ease, background-color 180ms ease;
+}
+
+.event-navbar .nav-link:hover {
+  color: #7c3aed;
+  background: #f6f3ff;
+}
+
+.event-navbar .nav-link.active {
+  color: #7c3aed;
+  background: #f3efff;
+}
+
+.event-navbar .login-btn {
+  margin-left: 8px;
+  padding: 9px 18px;
+  border-radius: 10px;
+  color: #ffffff;
+  background: linear-gradient(135deg, #7c3aed, #9f67ed);
+  box-shadow: 0 7px 16px rgba(124, 58, 237, 0.22);
+  font-size: 0.95rem;
+  font-weight: 700;
+  text-decoration: none;
+  transition: transform 180ms ease, box-shadow 180ms ease;
+}
+
+.event-navbar .login-btn:hover,
+.event-navbar .login-btn.active {
+  color: #ffffff;
+  transform: translateY(-1px);
+  box-shadow: 0 10px 20px rgba(124, 58, 237, 0.28);
+}
+
+.event-navbar .navbar-toggler {
+  border: 1px solid #e3e6ed;
+  border-radius: 10px;
+  padding: 8px;
+  box-shadow: none;
+}
+
+.event-navbar .navbar-toggler:focus {
+  border-color: #a78bfa;
+  box-shadow: 0 0 0 3px rgba(124, 58, 237, 0.12);
+}
+
+@media (max-width: 991.98px) {
+  .event-navbar {
+    padding: 10px 0;
+  }
+
+  .event-navbar .navbar-collapse {
+    margin-top: 12px;
+    padding: 10px;
+    border: 1px solid #edf0f5;
+    border-radius: 14px;
+    background: #ffffff;
+    box-shadow: 0 12px 30px rgba(35, 45, 66, 0.1);
+  }
+
+  .event-navbar .navbar-nav {
+    gap: 4px;
+  }
+
+  .event-navbar .nav-link {
+    width: 100%;
+  }
+
+  .event-navbar .login-btn {
+    display: block;
+    margin: 6px 0 2px;
+    text-align: center;
+  }
+}
