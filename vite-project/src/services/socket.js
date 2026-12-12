@@ -1,7 +1,10 @@
 import { io } from 'socket.io-client'
 
 export function createSocket(token) {
-  return io(import.meta.env.VITE_SOCKET_URL || import.meta.env.VITE_API_ORIGIN || 'http://localhost:5000', {
+  const apiUrl = import.meta.env.VITE_API_URL || 'http://localhost:5000/api'
+  const socketUrl = import.meta.env.VITE_SOCKET_URL || apiUrl.replace(/\/api\/?$/, '')
+
+  return io(socketUrl, {
     auth: { token },
     transports: ['websocket', 'polling'],
     reconnection: true,
