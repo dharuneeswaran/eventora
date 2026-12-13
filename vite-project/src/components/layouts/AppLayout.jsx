@@ -10,7 +10,7 @@ function AppLayout() {
   return (
     <div className="flex min-h-screen flex-col">
       {!isBookingPage && <Navbar />}
-      <main className={`flex-1 ${isBookingPage ? 'bg-[#111827]' : 'bg-[#111827]'}`}>
+      <main className="flex-1 bg-[#050505]">
         <Outlet />
       </main>
       {!isBookingPage && <Footer />}

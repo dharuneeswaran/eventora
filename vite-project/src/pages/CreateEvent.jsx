@@ -89,7 +89,7 @@ function CreateEvent() {
         <ArrowLeft size={16} />Back to dashboard
       </Link>
       <form onSubmit={handleSubmit(onSubmit)}
-        className="rounded-3xl border border-[#374151] bg-[#1F2937] p-6 shadow-[0_24px_60px_rgba(0,0,0,.28)] sm:p-8">
+        className="rounded-3xl border border-[#292929] bg-[#151515] p-6 shadow-[0_24px_60px_rgba(0,0,0,.28)] sm:p-8">
 
         <div className="mb-7 flex items-start gap-4">
           <span className="grid h-11 w-11 shrink-0 place-items-center rounded-xl bg-violet-500/15 text-violet-300"><CalendarPlus size={22} /></span>

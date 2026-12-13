@@ -7,7 +7,7 @@ function HomeLayout() {
     <>
       <Navbar />
 
-      <main className="min-h-screen bg-[#111827]">
+      <main className="min-h-screen bg-[#050505]">
         <Outlet />
       </main>
 

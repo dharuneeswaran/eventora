@@ -15,7 +15,7 @@ function WorkspaceSwitcher() {
           const workspace = workspaces.find(item => item._id === event.target.value)
           if (workspace) switchWorkspace(workspace)
         }}
-        className="max-w-36 rounded-lg border border-[#374151] bg-[#1F2937] px-2 py-2 text-sm font-semibold text-slate-200 outline-none focus:border-violet-500"
+        className="max-w-36 rounded-lg border border-[#292929] bg-[#151515] px-2 py-2 text-sm font-semibold text-slate-200 outline-none focus:border-[#E50914]"
         aria-label="Switch workspace"
       >
         {workspaces.map(workspace => (

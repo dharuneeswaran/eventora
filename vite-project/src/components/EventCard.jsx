@@ -8,7 +8,7 @@ function EventCard({ event }) {
     : eventDate.toLocaleDateString(undefined, { month: 'short', day: 'numeric', year: 'numeric' })
 
   return (
-    <article className="group overflow-hidden rounded-2xl border border-[#374151] bg-[#1F2937] shadow-[0_18px_45px_rgba(0,0,0,.18)] transition hover:-translate-y-1 hover:border-violet-500/40">
+    <article className="group overflow-hidden rounded-2xl border border-[#292929] bg-[#151515] shadow-[0_18px_45px_rgba(0,0,0,.3)] transition hover:-translate-y-1 hover:border-violet-500/40">
       {event.image ? (
         <img src={event.image} alt={event.title} className="h-48 w-full object-cover" loading="lazy" />
       ) : (

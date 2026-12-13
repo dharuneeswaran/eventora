@@ -47,11 +47,11 @@ function Register() {
   }
 
   return (
-    <div className="flex min-h-[65vh] items-center justify-center p-6">
+    <div className="auth-page flex min-h-[65vh] items-center justify-center p-6">
       <form
         noValidate
         onSubmit={handleSubmit(onSubmit)}
-        className="w-full max-w-md rounded-3xl border border-slate-100 bg-white p-8 shadow-xl shadow-purple-950/10 sm:p-10">
+        className="auth-panel w-full max-w-md rounded-3xl border border-slate-100 bg-white p-8 shadow-xl shadow-purple-950/10 sm:p-10">
 
         <h2 className="mb-2 text-center text-3xl font-bold tracking-tight text-slate-900">
           Create Account

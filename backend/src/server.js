@@ -39,7 +39,7 @@ app.use(express.json());
 // Health check
 app.get('/api/health', (req, res) => {
     res.status(200).json({
-        message: 'PulseWorks AI Backend is Running',
+        message: 'Eventora AI Backend is Running',
         status: 'success'
     });
 });

@@ -80,7 +80,7 @@ function NotificationBell() {
       <button
         type="button"
         onClick={() => { setOpen(current => !current); if (!open) markRead() }}
-        className="relative grid h-10 w-10 place-items-center rounded-lg border border-[#374151] bg-[#1F2937] text-slate-300 transition hover:border-violet-500/40 hover:text-violet-300"
+        className="relative grid h-10 w-10 place-items-center rounded-lg border border-[#292929] bg-[#151515] text-slate-300 transition hover:border-[#E50914] hover:text-[#FF1F2D]"
         aria-label={`Notifications, ${unreadCount} unread`}
         aria-expanded={open}
       >
@@ -93,10 +93,10 @@ function NotificationBell() {
       </button>
 
       {open && (
-        <div className="absolute right-0 top-12 z-50 w-[min(350px,calc(100vw-2rem))] overflow-hidden rounded-xl border border-[#374151] bg-[#1F2937] shadow-2xl">
-          <div className="flex items-center justify-between border-b border-[#374151] px-4 py-3">
+        <div className="absolute right-0 top-12 z-50 w-[min(350px,calc(100vw-2rem))] overflow-hidden rounded-xl border border-[#292929] bg-[#151515] shadow-2xl">
+          <div className="flex items-center justify-between border-b border-[#292929] px-4 py-3">
             <p className="inline-flex items-center gap-2 font-bold text-white"><Bell size={16} />Notifications</p>
-            {unreadCount > 0 && <span className="text-xs font-semibold text-purple-700">{unreadCount} unread</span>}
+            {unreadCount > 0 && <span className="text-xs font-semibold text-[#FF1F2D]">{unreadCount} unread</span>}
           </div>
           <div className="max-h-96 overflow-y-auto">
             {loading ? (
@@ -104,7 +104,7 @@ function NotificationBell() {
             ) : notifications.length === 0 ? (
               <p className="px-4 py-8 text-center text-sm text-slate-500">No notifications yet.</p>
             ) : notifications.map(notification => (
-              <article key={notification._id} className="border-b border-slate-100 px-4 py-3 last:border-0">
+              <article key={notification._id} className="border-b border-[#292929] px-4 py-3 last:border-0">
                 <p className="text-sm font-semibold text-slate-900">{notification.title || notification.type || 'Eventora update'}</p>
                 <p className="mt-1 text-sm text-slate-600">{notification.message || 'A new update is available.'}</p>
               </article>
